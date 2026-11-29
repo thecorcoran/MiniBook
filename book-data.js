@@ -938,6 +938,127 @@ const advancedPhonicsBooks = {
         'Story5': 'He planted seeds in the sunlit garden.',
         'Story6': 'He was the most helpful little friend.',
         'TheEnd': 'The End'
+    },
+    // Learning Folk decodable review books (checked against the Sound Studio sequence)
+    'lf_lake_day': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: a_e, ai, ay",
+        'Cover': "A Day at the Lake",
+        'Story1': "Jake and Kay go to the lake.",
+        'Story2': "They play in the waves all day.",
+        'Story3': "A snail is on a gray stone.",
+        'Story4': "Then the rain came.",
+        'Story5': "Jake and Kay wait in the cave.",
+        'Story6': "They made a game in the cave!",
+        'TheEnd': "The End"
+    },
+    'lf_bright_kite': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: i_e, igh, y",
+        'Cover': "Mike's Bright Kite",
+        'Story1': "Mike has a bright kite.",
+        'Story2': "He likes to fly it by the pines.",
+        'Story3': "The kite went up high in the sky.",
+        'Story4': "Why is it so high?",
+        'Story5': "At night, Mike rode his bike home.",
+        'Story6': "What a fine time!",
+        'TheEnd': "The End"
+    },
+    'lf_rose_goat': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: o_e, oa, ow",
+        'Cover': "Rose and the Goat",
+        'Story1': "Rose has a goat. Its name is Bo.",
+        'Story2': "Bo can go slow on the road.",
+        'Story3': "Bo ate the rope!",
+        'Story4': "Bo ate a bowl of oats.",
+        'Story5': "Rose and Bo float in a boat.",
+        'Story6': "Bo is home at last.",
+        'TheEnd': "The End"
+    },
+    'lf_green_sheep': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: ee, ea, he, she, we",
+        'Cover': "Three Green Sheep",
+        'Story1': "We see three green sheep.",
+        'Story2': "The sheep eat by the stream.",
+        'Story3': "She feeds them a treat.",
+        'Story4': "He sweeps the seat clean.",
+        'Story5': "The sheep sleep in a heap.",
+        'Story6': "We need to be still.",
+        'TheEnd': "The End"
+    },
+    'lf_dark_farm': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: ar, or",
+        'Cover': "Dark on the Farm",
+        'Story1': "It is dark on the farm.",
+        'Story2': "A big storm hits the farm.",
+        'Story3': "The horse is in the barn.",
+        'Story4': "The pig is in the yard.",
+        'Story5': "Mark shuts the barn door.",
+        'Story6': "By dawn, the storm is past.",
+        'TheEnd': "The End"
+    },
+    'lf_girl_bird': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: er, ir, ur",
+        'Cover': "The Girl and the Bird",
+        'Story1': "A girl sat on the curb.",
+        'Story2': "She saw a bird in the dirt.",
+        'Story3': "The bird had a hurt wing.",
+        'Story4': "The girl gave the bird a worm.",
+        'Story5': "The bird got firm on its feet.",
+        'Story6': "Then it went up, up, up!",
+        'TheEnd': "The End"
+    },
+    'lf_moon_room': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: oo (moon, book)",
+        'Cover': "The Moon and the Book",
+        'Story1': "Look at the moon!",
+        'Story2': "It is cool in my room.",
+        'Story3': "I took a good book to bed.",
+        'Story4': "The book has a moon in it.",
+        'Story5': "I look at it with my mom.",
+        'Story6': "Soon we will sleep.",
+        'TheEnd': "The End"
+    },
+    'lf_loud_cow': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: ou, ow",
+        'Cover': "The Loud Brown Cow",
+        'Story1': "A brown cow is in town.",
+        'Story2': "It is so loud! Moo, moo!",
+        'Story3': "The cow trots round and round.",
+        'Story4': "Now it sits down on the ground.",
+        'Story5': "A crowd stands by the cow.",
+        'Story6': "How proud the cow is!",
+        'TheEnd': "The End"
+    },
+    'lf_roy_coin': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: oi, oy",
+        'Cover': "The Boy and the Coin",
+        'Story1': "Roy is a boy with a toy.",
+        'Story2': "He digs in the soil.",
+        'Story3': "He spots a coin!",
+        'Story4': "Roy points at the coin.",
+        'Story5': "His mom said, 'Join me!'",
+        'Story6': "They drop the coin in a jar.",
+        'TheEnd': "The End"
+    },
+    'lf_hawk_lawn': {
+        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Focus': "Review: aw, au",
+        'Cover': "The Hawk on the Lawn",
+        'Story1': "At dawn, Paul saw a hawk.",
+        'Story2': "The hawk sat on the lawn.",
+        'Story3': "It had big claws.",
+        'Story4': "Paul can draw the hawk.",
+        'Story5': "The hawk gave a yawn.",
+        'Story6': "Then it was off to its nest.",
+        'TheEnd': "The End"
     }
 };
 
@@ -1187,11 +1308,136 @@ const findItDrawItBooks = {
     }
 };
 
+// Tier 5: Syllables & Morphology (Learning Folk decodable books)
+const tier5Books = {
+    'lf_foxes_boxes': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "-s, -es",
+        'Cover': "Foxes and Boxes",
+        'Story1': "Six foxes sat on six boxes.",
+        'Story2': "The foxes had red hats.",
+        'Story3': "They ate fish in dishes.",
+        'Story4': "Ten cats came to see the foxes.",
+        'Story5': "The cats had bells and bows.",
+        'Story6': "The foxes and cats are pals.",
+        'TheEnd': "The End"
+    },
+    'lf_fishing': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "-ing",
+        'Cover': "Fishing and Singing",
+        'Story1': "Dad and I are fishing.",
+        'Story2': "We are sitting in a boat.",
+        'Story3': "Dad is singing a song.",
+        'Story4': "A fish is jumping!",
+        'Story5': "I am reeling it in.",
+        'Story6': "We are rowing home to eat.",
+        'TheEnd': "The End"
+    },
+    'lf_jake_jumped': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "-ed (/t/, /d/, /ed/)",
+        'Cover': "Jake Jumped",
+        'Story1': "Jake jumped in the mud.",
+        'Story2': "He landed with a splash.",
+        'Story3': "Mom looked at Jake.",
+        'Story4': "Jake smiled.",
+        'Story5': "Mom filled the tub.",
+        'Story6': "Jake rested in the bath.",
+        'TheEnd': "The End"
+    },
+    'lf_popcorn': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "Compound words",
+        'Cover': "Popcorn at Bedtime",
+        'Story1': "It is bedtime.",
+        'Story2': "We get popcorn and cupcakes.",
+        'Story3': "My backpack is on the bed.",
+        'Story4': "I see a rainbow on my quilt.",
+        'Story5': "Dad has a book with a starfish.",
+        'Story6': "Then it is lights out.",
+        'TheEnd': "The End"
+    },
+    'lf_kitten_basket': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "Closed syllables (rab|bit)",
+        'Cover': "The Kitten in the Basket",
+        'Story1': "A kitten is in a basket.",
+        'Story2': "The kitten has a napkin.",
+        'Story3': "We had a picnic.",
+        'Story4': "The kitten ate a muffin!",
+        'Story5': "Then it had a nap on a blanket.",
+        'Story6': "What a fun picnic!",
+        'TheEnd': "The End"
+    },
+    'lf_robot_pilot': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "Open syllables (ro|bot)",
+        'Cover': "The Robot Pilot",
+        'Story1': "Bo is a robot.",
+        'Story2': "Bo is a pilot.",
+        'Story3': "Bo can open the jet.",
+        'Story4': "The jet is silent.",
+        'Story5': "Then Bo hums a tune.",
+        'Story6': "Bo is a robot with music!",
+        'TheEnd': "The End"
+    },
+    'lf_funny_puppy': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "-y ending",
+        'Cover': "The Funny Puppy",
+        'Story1': "Sam has a puppy.",
+        'Story2': "The puppy is funny.",
+        'Story3': "It is sunny and windy.",
+        'Story4': "The puppy gets muddy.",
+        'Story5': "Sam and the puppy get in the tub.",
+        'Story6': "Now the puppy is happy!",
+        'TheEnd': "The End"
+    },
+    'lf_little_turtle': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "-le ending",
+        'Cover': "The Little Turtle",
+        'Story1': "A little turtle sat on a table.",
+        'Story2': "It had a purple apple.",
+        'Story3': "A bubble popped.",
+        'Story4': "The turtle giggled.",
+        'Story5': "It is a simple puzzle.",
+        'Story6': "The little turtle is happy.",
+        'TheEnd': "The End"
+    },
+    'lf_faster': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "-er, -est",
+        'Cover': "Faster and Faster",
+        'Story1': "Max runs fast.",
+        'Story2': "Kim runs faster.",
+        'Story3': "Jen is the fastest.",
+        'Story4': "The hill is steeper now.",
+        'Story5': "Max is slower, but he is strong.",
+        'Story6': "The best part is the end!",
+        'TheEnd': "The End"
+    },
+    'lf_unpack': {
+        'Tier': "Tier 5: Syllables & Morphology",
+        'Focus': "un-, re-",
+        'Cover': "Unpack and Repaint",
+        'Story1': "We unpack the van.",
+        'Story2': "Dad can unlock the shed.",
+        'Story3': "We repaint the gate.",
+        'Story4': "Mom refills the paint can.",
+        'Story5': "I am unhappy with my part.",
+        'Story6': "So I repaint it!",
+        'TheEnd': "The End"
+    }
+};
+
 // Global unified registry of all books across all 5 Tiers
 const allBooksRegistry = {
     ...(typeof foundationsBooks !== 'undefined' ? foundationsBooks : {}),
     ...(typeof learnToReadBooks !== 'undefined' ? learnToReadBooks : {}),
     ...(typeof blendsAndSegmentsBooks !== 'undefined' ? blendsAndSegmentsBooks : {}),
     ...(typeof advancedPhonicsBooks !== 'undefined' ? advancedPhonicsBooks : {}),
+    ...(typeof tier5Books !== 'undefined' ? tier5Books : {}),
     ...(typeof findItDrawItBooks !== 'undefined' ? findItDrawItBooks : {})
 };

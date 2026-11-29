@@ -15,8 +15,8 @@ The library is organized into a systematic, cumulative phonics ladder:
 | **Tier 1** | **Foundations** | High-frequency letter-sound order (`m, s, a, t, b, c, i, f, n, o, h, d, g, l, e, p, r, u, j, k, w, y, x, q, z, v`) & oral blending/segmenting | *Letter Sounds Groups 1–6* (6 books) |
 | **Tier 2** | **CVC & Closed Syllables** | Short vowels (`-at, -an, -am, -ap, -en, -ed, -et, -ig, -in, -ip, -og, -op, -ug, -un`) & word families | *Learn to Read Kits, Levels 1–6* (24 books) |
 | **Tier 3** | **Blends & Digraphs** | Initial L-blends, R-blends, S-blends, and consonant digraphs (`sh, ch, th, wh, -ck`) | *Blends & Digraphs Collection* (24 books) |
-| **Tier 4** | **Advanced Phonics** | Silent E / VCe (`a_e, i_e, o_e, u_e`), Vowel Teams (`ai/ay, ee/ea, oa/oe, igh/ie`), Bossy R (`ar, er, ir, or, ur`), and Diphthongs (`oi/oy, ou/ow, au/aw, oo/ew`) | *Advanced Phonics Collection* (20 books) |
-| **Tier 5** | **Syllables & Morphology** | 6 Syllable Types (Closed, Open, VCe, Vowel Team, R-Controlled, -C-le) & Affixes (`-s, -ed, -ing, un-, re-, -ful`) | *Morphology Decodables & Custom Builder* |
+| **Tier 4** | **Advanced Phonics** | Silent E / VCe (`a_e, i_e, o_e, u_e`), Vowel Teams (`ai/ay, ee/ea, oa/oe, igh/ie`), Bossy R (`ar, er, ir, or, ur`), and Diphthongs (`oi/oy, ou/ow, au/aw, oo/ew`) | *Advanced Phonics Collection* (20 books) + 10 Learning Folk review books checked word-by-word against the Sound Studio sequence |
+| **Tier 5** | **Syllables & Morphology** | 6 Syllable Types (Closed, Open, VCe, Vowel Team, R-Controlled, -C-le) & Affixes (`-s, -ed, -ing, un-, re-, -ful`) | *Syllables & Endings Collection* (10 Learning Folk decodable books) + Custom Builder |
 | **Supplement** | **Fine Motor & Vocabulary** | Cross-cutting real-world observation and drawing prompts tagged to phonics tiers | *Find It, Draw It Collection* (20 books) |
 
 ---
