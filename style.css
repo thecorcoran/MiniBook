@@ -531,6 +531,11 @@ nav ul li a.active-nav {
     color: #7e22ce;
 }
 
+.together-book-card .card-badge {
+    background: #fef3c7;
+    color: #92400e;
+}
+
 .tier5-book-card .card-badge {
     background: #fdf2f8;
     color: #be185d;

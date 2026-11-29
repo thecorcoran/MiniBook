@@ -388,10 +388,12 @@ const rhymingBooks = learnToReadBooks;
 // ============================================================================
 // TIER 3: Blends & Digraphs (Consonant Clusters & Multiletter Phonograms)
 // ============================================================================
-const blendsAndSegmentsBooks = {
+// The original Tier 3 tongue-twister books: fun to read aloud together, but full of words a
+// Tier 3 reader has not been taught yet. Kept for reading together.
+const readTogetherBooks = {
     // L-Blends
     'bl_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial L-Blend (bl-)',
         'Cover': 'The Blue Blob (bl-)',
         'Story1': 'A blue blob blows bubbles.',
@@ -403,7 +405,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'cl_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial L-Blend (cl-)',
         'Cover': 'The Clever Clown (cl-)',
         'Story1': 'A clown has a big clock.',
@@ -415,7 +417,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'fl_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial L-Blend (fl-)',
         'Cover': 'The Flying Flag (fl-)',
         'Story1': 'A flag is on the floor.',
@@ -427,7 +429,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'gl_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial L-Blend (gl-)',
         'Cover': 'The Glad Gladiator (gl-)',
         'Story1': 'A glad gladiator gleams.',
@@ -439,7 +441,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'pl_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial L-Blend (pl-)',
         'Cover': 'The Playful Puppy (pl-)',
         'Story1': 'A playful puppy plays.',
@@ -451,7 +453,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'sl_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial L-Blend (sl-)',
         'Cover': 'The Slimy Slug (sl-)',
         'Story1': 'A slimy slug slides along.',
@@ -465,7 +467,7 @@ const blendsAndSegmentsBooks = {
 
     // R-Blends
     'br_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial R-Blend (br-)',
         'Cover': 'The Brave Brown Bear (br-)',
         'Story1': 'A brave brown bear brings berries.',
@@ -477,7 +479,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'cr_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial R-Blend (cr-)',
         'Cover': 'The Crab and the Crow (cr-)',
         'Story1': 'A crab crawls on the crisp sand.',
@@ -489,7 +491,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'dr_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial R-Blend (dr-)',
         'Cover': 'The Drum in the Drizzle (dr-)',
         'Story1': 'A drum gets wet in the drizzle.',
@@ -501,7 +503,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'fr_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial R-Blend (fr-)',
         'Cover': 'The Frog with a Friend (fr-)',
         'Story1': 'A frog has a friendly friend.',
@@ -513,7 +515,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'gr_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial R-Blend (gr-)',
         'Cover': 'The Great Green Grape (gr-)',
         'Story1': 'A great green grape grows.',
@@ -525,7 +527,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'pr_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial R-Blend (pr-)',
         'Cover': 'The Proud Prince (pr-)',
         'Story1': 'A proud prince has a prize.',
@@ -537,7 +539,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'tr_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial R-Blend (tr-)',
         'Cover': 'The Train on the Track (tr-)',
         'Story1': 'A train travels on the track.',
@@ -551,7 +553,7 @@ const blendsAndSegmentsBooks = {
 
     // S-Blends
     'sk_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial S-Blend (sk-)',
         'Cover': 'The Skilled Skunk (sk-)',
         'Story1': 'A skilled skunk can skate.',
@@ -563,7 +565,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'sm_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial S-Blend (sm-)',
         'Cover': 'The Small Snail (sm-)',
         'Story1': 'A small snail smiles a smile.',
@@ -575,7 +577,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'sn_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial S-Blend (sn-)',
         'Cover': 'The Sneaky Snake (sn-)',
         'Story1': 'A sneaky snake snacks on seeds.',
@@ -587,7 +589,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'sp_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial S-Blend (sp-)',
         'Cover': 'The Sporty Spider (sp-)',
         'Story1': 'A sporty spider spins a web.',
@@ -599,7 +601,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'st_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial S-Blend (st-)',
         'Cover': 'The Star on the Stage (st-)',
         'Story1': 'A star stands on the stage.',
@@ -611,7 +613,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'sw_blend': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Initial S-Blend (sw-)',
         'Cover': 'The Sweet Swan (sw-)',
         'Story1': 'A sweet swan swims swiftly.',
@@ -625,7 +627,7 @@ const blendsAndSegmentsBooks = {
 
     // Digraphs & Segments
     'ch_segment': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Digraph (ch-)',
         'Cover': 'The Chick on the Bench (ch-)',
         'Story1': 'A cheerful chick sits on a bench.',
@@ -637,7 +639,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'sh_segment': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Digraph (sh-)',
         'Cover': 'The Sheep on the Jeep (sh-)',
         'Story1': 'A shiny sheep is on a jeep.',
@@ -649,7 +651,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'th_segment': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Digraph (th-)',
         'Cover': 'The Thing on the Thorn (th-)',
         'Story1': 'A little thing is on a thorn.',
@@ -661,7 +663,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'wh_segment': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Digraph (wh-)',
         'Cover': 'The White Whale (wh-)',
         'Story1': 'A white whale swims in the waves.',
@@ -673,7 +675,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'ck_segment': {
-        'Tier': 'Tier 3: Blends & Digraphs',
+        'Tier': 'Read Together: Blends & Digraphs',
         'Focus': 'Final Digraph (-ck)',
         'Cover': 'The Duck on the Rock (-ck)',
         'Story1': 'A black duck sat on a rock.',
@@ -682,6 +684,155 @@ const blendsAndSegmentsBooks = {
         'Story4': 'He went down to the dock.',
         'Story5': 'He gave the door a knock.',
         'Story6': 'Quick duck on the rock!',
+        'TheEnd': 'The End'
+    }
+};
+
+// Tier 3: Digraphs & Blends. Decodable books in Sound Studio's order (sh, ch, th, ck, wh, ng, nk,
+// then l-, r-, s- and end blends). Each book uses only the patterns taught up to its own.
+const blendsAndSegmentsBooks = {
+    'lf3_fish_shop': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Digraph sh',
+        'Cover': 'The Fish Shop',
+        'Story1': 'Josh has a fish shop.',
+        'Story2': 'A red fish is in a dish.',
+        'Story3': '"I wish I had a ship!" said the fish.',
+        'Story4': 'Josh had a tin ship.',
+        'Story5': 'Josh set the ship in the dish.',
+        'Story6': 'Hush! The fish is in his ship!',
+        'TheEnd': 'The End'
+    },
+    'lf3_chip_chick': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Digraph ch',
+        'Cover': 'Chad and the Chips',
+        'Story1': 'Chad is a pup.',
+        'Story2': 'Chad sits in a hut on a hill.',
+        'Story3': 'Chad can run and chug up the hill.',
+        'Story4': 'Mom has a dish of chips.',
+        'Story5': 'Chad had a lot of chips.',
+        'Story6': 'Chad had so much fun!',
+        'TheEnd': 'The End'
+    },
+    'lf3_seth_moth': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Digraph th',
+        'Cover': 'Seth and the Moth',
+        'Story1': 'Seth has a moth.',
+        'Story2': 'The moth is thin.',
+        'Story3': 'Seth set the moth on a dish.',
+        'Story4': 'Then the moth hid in the bath.',
+        'Story5': '"Is this the moth? It is on my chin!"',
+        'Story6': 'That moth is a lot of fun!',
+        'TheEnd': 'The End'
+    },
+    'lf3_jack_duck': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Digraph ck',
+        'Cover': 'Jack and the Duck',
+        'Story1': 'Jack has a duck.',
+        'Story2': 'The duck sat on a rock.',
+        'Story3': '"Quack, quack!" said the duck.',
+        'Story4': 'Jack got a sack of bugs.',
+        'Story5': 'Peck, peck! The duck had the bugs.',
+        'Story6': 'Then Jack and the duck sat back on the rock.',
+        'TheEnd': 'The End'
+    },
+    'lf3_whiz_pup': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Digraph wh',
+        'Cover': 'Whiz the Pup',
+        'Story1': 'Whiz is a pup.',
+        'Story2': 'Whiz can run and run. He is a whiz!',
+        'Story3': 'Which pup is in the mud? Whiz!',
+        'Story4': 'Wham! Whiz got mud on Mom.',
+        'Story5': '"Whiz!" said Mom. "Get in the bath!"',
+        'Story6': 'When Whiz had his bath, he had a nap.',
+        'TheEnd': 'The End'
+    },
+    'lf3_king_sings': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Digraph ng',
+        'Cover': 'The King Sings',
+        'Story1': 'A king can sing.',
+        'Story2': 'He sings a long song.',
+        'Story3': 'Ding, dong! The bell rang.',
+        'Story4': 'A bug sat on the king\'s ring.',
+        'Story5': 'The bug sang a song. Bing, bang!',
+        'Story6': 'The king and the bug sing a long song.',
+        'TheEnd': 'The End'
+    },
+    'lf3_hank_tank': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Digraph nk',
+        'Cover': 'Hank and the Tank',
+        'Story1': 'Hank has a pink tank.',
+        'Story2': 'A fish is in the tank.',
+        'Story3': 'Hank had to think. Is the fish sad?',
+        'Story4': 'Hank got a big pink rock.',
+        'Story5': 'Bonk! The rock sank in the tank.',
+        'Story6': 'The fish sat on the pink rock. "Thanks, Hank!"',
+        'TheEnd': 'The End'
+    },
+    'lf3_glad_clam': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'L-blends (bl, cl, fl, gl, pl, sl)',
+        'Cover': 'The Glad Clam',
+        'Story1': 'A clam sat on a flat rock.',
+        'Story2': 'A slug slid up to the clam.',
+        'Story3': '"Can I sit on the flat rock?" said the slug.',
+        'Story4': '"Yes! I am glad you can," said the clam.',
+        'Story5': 'Then a black bug got on the rock.',
+        'Story6': 'Clap, clap! The clam, the slug, and the bug sit on the flat rock.',
+        'TheEnd': 'The End'
+    },
+    'lf3_crab_frog': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'R-blends (br, cr, dr, fr, gr, tr)',
+        'Cover': 'The Crab and the Frog',
+        'Story1': 'A crab sat on a log.',
+        'Story2': 'A frog got on the log.',
+        'Story3': '"Hiss!" said the crab. "It is my log!"',
+        'Story4': 'The frog did a trick. He did a flip!',
+        'Story5': 'The crab had a big grin.',
+        'Story6': 'The crab and the frog are pals.',
+        'TheEnd': 'The End'
+    },
+    'lf3_stan_sled': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'S-blends (sk, sl, sm, sn, sp, st, sw)',
+        'Cover': 'Stan and the Sled',
+        'Story1': 'Stan has a red sled.',
+        'Story2': 'The sled is on top of a hill.',
+        'Story3': 'Swish! Stan can not stop!',
+        'Story4': 'The sled spun and slid.',
+        'Story5': 'Stan fell in the mud. Splat!',
+        'Story6': '"I will skip the sled," said Stan. "I will get a snack!"',
+        'TheEnd': 'The End'
+    },
+    'lf3_best_nest': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'End blends (nd, nt, mp, st, sk, lt)',
+        'Cover': 'The Best Nest',
+        'Story1': 'A hen has a nest.',
+        'Story2': 'It is the best nest!',
+        'Story3': 'The nest is on a big stump.',
+        'Story4': 'The wind can not get to the nest.',
+        'Story5': 'Six eggs are in the nest.',
+        'Story6': 'Crack! Six chicks hop up. The hen is glad.',
+        'TheEnd': 'The End'
+    },
+    'lf3_pond_trip': {
+        'Tier': 'Tier 3: Digraphs & Blends',
+        'Focus': 'Review: digraphs and blends',
+        'Cover': 'A Trip to the Pond',
+        'Story1': 'Frank and Glen went to the pond.',
+        'Story2': 'Glen had a net. Frank had a long stick.',
+        'Story3': 'A frog sat on a stump in the pond.',
+        'Story4': '"Get it!" said Glen. Splash!',
+        'Story5': 'The frog swam off.',
+        'Story6': '"That frog is quick!" said Frank. "Next trip, we will get him!"',
         'TheEnd': 'The End'
     }
 };
@@ -1435,6 +1586,7 @@ const allBooksRegistry = {
     ...(typeof foundationsBooks !== 'undefined' ? foundationsBooks : {}),
     ...(typeof learnToReadBooks !== 'undefined' ? learnToReadBooks : {}),
     ...(typeof blendsAndSegmentsBooks !== 'undefined' ? blendsAndSegmentsBooks : {}),
+    ...(typeof readTogetherBooks !== 'undefined' ? readTogetherBooks : {}),
     ...(typeof advancedPhonicsBooks !== 'undefined' ? advancedPhonicsBooks : {}),
     ...(typeof tier5Books !== 'undefined' ? tier5Books : {}),
     ...(typeof findItDrawItBooks !== 'undefined' ? findItDrawItBooks : {})

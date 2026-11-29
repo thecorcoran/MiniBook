@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const blendsAndSegmentsContainer = document.getElementById('blends-and-segments-books-container');
     const advancedPhonicsContainer = document.getElementById('advanced-phonics-books-container');
     const tier5Container = document.getElementById('tier5-books-container');
+    const readTogetherContainer = document.getElementById('read-together-books-container');
     const findItDrawItContainer = document.getElementById('find-it-draw-it-books-container');
 
     // PDF Generation Function
@@ -258,6 +259,8 @@ document.addEventListener('DOMContentLoaded', () => {
             badge.textContent = 'Tier 3: Blends & Digraphs';
         } else if (bookType === 'advanced') {
             badge.textContent = 'Tier 4: VCe & Teams';
+        } else if (bookType === 'together') {
+            badge.textContent = 'Read Together';
         } else if (bookType === 'tier5') {
             badge.textContent = 'Tier 5: Syllables';
         } else {
@@ -415,6 +418,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (advancedPhonicsContainer && typeof advancedPhonicsBooks !== 'undefined') {
         populateBooks(advancedPhonicsBooks, advancedPhonicsContainer, 'advanced');
     }
+    if (readTogetherContainer && typeof readTogetherBooks !== 'undefined') {
+        populateBooks(readTogetherBooks, readTogetherContainer, 'together');
+    }
     if (tier5Container && typeof tier5Books !== 'undefined') {
         populateBooks(tier5Books, tier5Container, 'tier5');
     }
@@ -431,6 +437,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'blends': [document.getElementById('blends-and-segments-books')],
         'advanced': [document.getElementById('advanced-phonics-books')],
         'tier5': [document.getElementById('tier5-books')],
+        'together': [document.getElementById('read-together-books')],
         'find-it': [document.getElementById('find-it-draw-it-books')]
     };
 
