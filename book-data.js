@@ -5,7 +5,7 @@
 // ============================================================================
 const foundationsBooks = {
     'letters_group1': {
-        'Tier': 'Tier 1: Foundations',
+        'Tier': 'Stage 1: Foundations',
         'Focus': 'm, s, a, t',
         'Cover': 'Letter Sounds: M, S, A, T',
         'Story1': 'M says /m/ as in mat and map.',
@@ -17,7 +17,7 @@ const foundationsBooks = {
         'TheEnd': 'The End'
     },
     'letters_group2': {
-        'Tier': 'Tier 1: Foundations',
+        'Tier': 'Stage 1: Foundations',
         'Focus': 'b, c, i, f',
         'Cover': 'Letter Sounds: B, C, I, F',
         'Story1': 'B says /b/ as in bat and bug.',
@@ -29,7 +29,7 @@ const foundationsBooks = {
         'TheEnd': 'The End'
     },
     'letters_group3': {
-        'Tier': 'Tier 1: Foundations',
+        'Tier': 'Stage 1: Foundations',
         'Focus': 'n, o, h, d',
         'Cover': 'Letter Sounds: N, O, H, D',
         'Story1': 'N says /n/ as in nut and net.',
@@ -41,7 +41,7 @@ const foundationsBooks = {
         'TheEnd': 'The End'
     },
     'letters_group4': {
-        'Tier': 'Tier 1: Foundations',
+        'Tier': 'Stage 1: Foundations',
         'Focus': 'g, l, e, p',
         'Cover': 'Letter Sounds: G, L, E, P',
         'Story1': 'G says /g/ as in gum and gas.',
@@ -53,7 +53,7 @@ const foundationsBooks = {
         'TheEnd': 'The End'
     },
     'letters_group5': {
-        'Tier': 'Tier 1: Foundations',
+        'Tier': 'Stage 1: Foundations',
         'Focus': 'r, u, j, k',
         'Cover': 'Letter Sounds: R, U, J, K',
         'Story1': 'R says /r/ as in red and rug.',
@@ -65,7 +65,7 @@ const foundationsBooks = {
         'TheEnd': 'The End'
     },
     'letters_group6': {
-        'Tier': 'Tier 1: Foundations',
+        'Tier': 'Stage 1: Foundations',
         'Focus': 'w, y, x, q, z, v',
         'Cover': 'Letter Sounds: W, Y, X, Q, Z, V',
         'Story1': 'W says /w/ as in wig and wet.',
@@ -84,7 +84,7 @@ const foundationsBooks = {
 const learnToReadBooks = {
     // Level 1: Short A
     'fat_cat': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short a (-at)',
         'Cover': 'The Fat Cat',
         'Story1': 'A fat cat sat on a mat.',
@@ -96,7 +96,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'dan_and_fan': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short a (-an)',
         'Cover': 'Dan and the Fan',
         'Story1': 'Dan has a big tan van.',
@@ -108,7 +108,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'sam_and_jam': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short a (-am)',
         'Cover': 'Sam and the Jam',
         'Story1': 'Sam is a big ram.',
@@ -120,7 +120,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'max_and_cap': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short a (-ap, -ax)',
         'Cover': 'Max and His Cap',
         'Story1': 'Max the cat has a red cap.',
@@ -132,7 +132,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'tag_and_bag': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short a (-ag)',
         'Cover': 'Tag and the Bag',
         'Story1': 'Tag is a big pup.',
@@ -146,7 +146,7 @@ const learnToReadBooks = {
 
     // Level 2: Short E
     'red_hen': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short e (-en)',
         'Cover': 'The Red Hen',
         'Story1': 'A red hen has a pen.',
@@ -158,7 +158,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'ben_and_ted': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short e (-ed)',
         'Cover': 'Ben and Ted',
         'Story1': 'Ben has a red bed.',
@@ -170,7 +170,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'wet_pet': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short e (-et)',
         'Cover': 'The Wet Pet',
         'Story1': 'Meg has a pet pup.',
@@ -182,7 +182,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'peg_and_egg': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short e (-eg)',
         'Cover': 'Peg and the Egg',
         'Story1': 'Peg has a red hen.',
@@ -196,7 +196,7 @@ const learnToReadBooks = {
 
     // Level 3: Short I
     'pig_with_wig': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short i (-ig)',
         'Cover': 'The Pig in a Wig',
         'Story1': 'A pig has a big wig.',
@@ -208,7 +208,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'tim_and_fin': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short i (-in)',
         'Cover': 'Tim and the Fin',
         'Story1': 'Tim has a tin bin.',
@@ -220,7 +220,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'pip_the_pup': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short i (-ip)',
         'Cover': 'Pip the Pup',
         'Story1': 'Pip is a pup.',
@@ -232,7 +232,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'kid_and_lid': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short i (-id, -it)',
         'Cover': 'The Kid and the Lid',
         'Story1': 'A kid has a tin lid.',
@@ -246,7 +246,7 @@ const learnToReadBooks = {
 
     // Level 4: Short O
     'frog_on_log': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short o (-og)',
         'Cover': 'A Hog on a Log',
         'Story1': 'A hog sat on a log in the fog.',
@@ -258,7 +258,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'pop_and_mop': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short o (-op)',
         'Cover': 'Pop and the Mop',
         'Story1': 'Pop has a big wet mop.',
@@ -270,7 +270,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'dot_and_pot': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short o (-ot, -ox)',
         'Cover': 'Dot and the Pot',
         'Story1': 'Dot the fox has a pot.',
@@ -284,7 +284,7 @@ const learnToReadBooks = {
 
     // Level 5: Short U
     'bug_in_rug': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short u (-ug)',
         'Cover': 'A Bug in a Rug',
         'Story1': 'A bug is in a rug.',
@@ -296,7 +296,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'pup_in_sun': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short u (-un, -up)',
         'Cover': 'Pup in the Sun',
         'Story1': 'Pup can run in the sun.',
@@ -308,7 +308,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'cub_in_tub': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short u (-ub, -ud)',
         'Cover': 'The Cub in the Tub',
         'Story1': 'A cub is in the mud.',
@@ -320,7 +320,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'nut_in_hut': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'Short u (-ut)',
         'Cover': 'The Nut in the Hut',
         'Story1': 'A nut is in a hut.',
@@ -334,7 +334,7 @@ const learnToReadBooks = {
 
     // Level 6: Review & Word Family Fun
     'cat_and_rat': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'CVC Mixed Review',
         'Cover': 'The Cat and the Rat',
         'Story1': 'A big cat had a nap.',
@@ -346,7 +346,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'hen_in_pen': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'CVC Mixed Review',
         'Cover': 'The Hen in the Pen',
         'Story1': 'A red hen has a pen.',
@@ -358,7 +358,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'dog_and_pup': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'CVC Mixed Review',
         'Cover': 'The Dog and the Pup',
         'Story1': 'A big dog got up.',
@@ -370,7 +370,7 @@ const learnToReadBooks = {
         'TheEnd': 'The End'
     },
     'six_little_bugs': {
-        'Tier': 'Tier 2: CVC Short Vowels',
+        'Tier': 'Stage 2: CVC Short Vowels',
         'Focus': 'CVC Mixed Review',
         'Cover': 'Six Big Bugs',
         'Story1': 'Six big bugs sat on a log.',
@@ -388,8 +388,8 @@ const rhymingBooks = learnToReadBooks;
 // ============================================================================
 // TIER 3: Blends & Digraphs (Consonant Clusters & Multiletter Phonograms)
 // ============================================================================
-// The original Tier 3 tongue-twister books: fun to read aloud together, but full of words a
-// Tier 3 reader has not been taught yet. Kept for reading together.
+// The original Stage 3 tongue-twister books: fun to read aloud together, but full of words a
+// Stage 3 reader has not been taught yet. Kept for reading together.
 const readTogetherBooks = {
     // L-Blends
     'bl_blend': {
@@ -688,11 +688,11 @@ const readTogetherBooks = {
     }
 };
 
-// Tier 3: Digraphs & Blends. Decodable books in Sound Studio's order (sh, ch, th, ck, wh, ng, nk,
+// Stage 3: Digraphs & Blends. Decodable books in Sound Studio's order (sh, ch, th, ck, wh, ng, nk,
 // then l-, r-, s- and end blends). Each book uses only the patterns taught up to its own.
 const blendsAndSegmentsBooks = {
     'lf3_fish_shop': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Digraph sh',
         'Cover': 'The Fish Shop',
         'Story1': 'Josh has a fish shop.',
@@ -704,7 +704,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_chip_chick': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Digraph ch',
         'Cover': 'Chad and the Chips',
         'Story1': 'Chad is a pup.',
@@ -716,7 +716,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_seth_moth': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Digraph th',
         'Cover': 'Seth and the Moth',
         'Story1': 'Seth has a moth.',
@@ -728,7 +728,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_jack_duck': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Digraph ck',
         'Cover': 'Jack and the Duck',
         'Story1': 'Jack has a duck.',
@@ -740,7 +740,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_whiz_pup': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Digraph wh',
         'Cover': 'Whiz the Pup',
         'Story1': 'Whiz is a pup.',
@@ -752,7 +752,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_king_sings': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Digraph ng',
         'Cover': 'The King Sings',
         'Story1': 'A king can sing.',
@@ -764,7 +764,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_hank_tank': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Digraph nk',
         'Cover': 'Hank and the Tank',
         'Story1': 'Hank has a pink tank.',
@@ -776,7 +776,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_glad_clam': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'L-blends (bl, cl, fl, gl, pl, sl)',
         'Cover': 'The Glad Clam',
         'Story1': 'A clam sat on a flat rock.',
@@ -788,7 +788,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_crab_frog': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'R-blends (br, cr, dr, fr, gr, tr)',
         'Cover': 'The Crab and the Frog',
         'Story1': 'A crab sat on a log.',
@@ -800,7 +800,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_stan_sled': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'S-blends (sk, sl, sm, sn, sp, st, sw)',
         'Cover': 'Stan and the Sled',
         'Story1': 'Stan has a red sled.',
@@ -812,7 +812,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_best_nest': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'End blends (nd, nt, mp, st, sk, lt)',
         'Cover': 'The Best Nest',
         'Story1': 'A hen has a nest.',
@@ -824,7 +824,7 @@ const blendsAndSegmentsBooks = {
         'TheEnd': 'The End'
     },
     'lf3_pond_trip': {
-        'Tier': 'Tier 3: Digraphs & Blends',
+        'Tier': 'Stage 3: Digraphs & Blends',
         'Focus': 'Review: digraphs and blends',
         'Cover': 'A Trip to the Pond',
         'Story1': 'Frank and Glen went to the pond.',
@@ -843,7 +843,7 @@ const blendsAndSegmentsBooks = {
 const advancedPhonicsBooks = {
     // VCe / Silent E (Magic E)
     'cake_by_lake': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Silent E (a_e)',
         'Cover': 'The Cake by the Lake',
         'Story1': 'A snake sat by the lake.',
@@ -855,7 +855,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'bike_and_hike': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Silent E (i_e)',
         'Cover': "Mike's Bike Hike",
         'Story1': 'Mike has a white bike.',
@@ -867,7 +867,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'mole_in_hole': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Silent E (o_e)',
         'Cover': 'The Mole in the Hole',
         'Story1': 'A mole has a home in a hole.',
@@ -879,7 +879,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'mule_and_flute': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Silent E (u_e)',
         'Cover': 'The Mule with a Flute',
         'Story1': 'A mule has a flute.',
@@ -891,7 +891,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'pete_the_athlete': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Silent E (e_e)',
         'Cover': 'Pete and Steve',
         'Story1': 'Pete and Steve run in a race.',
@@ -905,7 +905,7 @@ const advancedPhonicsBooks = {
 
     // Vowel Teams
     'rain_on_train': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Vowel Teams (ai, ay)',
         'Cover': 'The Rain on the Train',
         'Story1': 'Gray rain fell on the train.',
@@ -917,7 +917,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'bee_in_tree': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Vowel Teams (ee, ea)',
         'Cover': 'The Bee in the Tree',
         'Story1': 'A queen bee is in a green tree.',
@@ -929,7 +929,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'boat_and_goat': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Vowel Teams (oa, oe)',
         'Cover': 'The Goat on the Boat',
         'Story1': 'A goat has a coat.',
@@ -941,7 +941,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'night_in_flight': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Vowel Teams (igh, ie)',
         'Cover': 'The Kite in Flight',
         'Story1': 'Jen has a bright kite.',
@@ -953,7 +953,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'pie_and_tie': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Vowel Teams (ie, igh)',
         'Cover': 'The Pie with a Tie',
         'Story1': 'A crow flies high in the sky.',
@@ -967,7 +967,7 @@ const advancedPhonicsBooks = {
 
     // R-Controlled Vowels ("Bossy R")
     'star_in_car': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'R-Controlled (ar)',
         'Cover': 'The Star in the Car',
         'Story1': 'A star is in a car.',
@@ -979,7 +979,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'bird_and_fern': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'R-Controlled (er, ir, ur)',
         'Cover': 'The Bird on the Fern',
         'Story1': 'A bird sits on a fern.',
@@ -991,7 +991,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'corn_on_horn': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'R-Controlled (or, ore)',
         'Cover': 'The Corn on the Horn',
         'Story1': 'A goat woke up at dawn.',
@@ -1003,7 +1003,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'turtle_in_surf': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'R-Controlled (ur, er)',
         'Cover': 'The Crab in the Surf',
         'Story1': 'A crab is in the surf.',
@@ -1017,7 +1017,7 @@ const advancedPhonicsBooks = {
 
     // Diphthongs & Variant Vowels
     'coin_in_soil': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Diphthong (oi, oy)',
         'Cover': 'The Coin in the Soil',
         'Story1': 'A boy digs in the soil.',
@@ -1029,7 +1029,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'cloud_and_mouse': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Diphthong (ou, ow)',
         'Cover': 'The Mouse in the Cloud',
         'Story1': 'A brown mouse sits in a house.',
@@ -1041,7 +1041,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'hawk_in_dawn': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Variant Vowel (au, aw)',
         'Cover': 'The Hawk at Dawn',
         'Story1': 'A hawk flies at dawn.',
@@ -1053,7 +1053,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'moon_and_spoon': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Variant Vowel (oo, ew)',
         'Cover': 'The Moon and the Spoon',
         'Story1': 'A spoon looks at the moon.',
@@ -1065,7 +1065,7 @@ const advancedPhonicsBooks = {
         'TheEnd': 'The End'
     },
     'cook_and_book': {
-        'Tier': 'Tier 4: VCe & Vowel Teams',
+        'Tier': 'Stage 4: VCe & Vowel Teams',
         'Focus': 'Variant Vowel (short oo)',
         'Cover': 'The Cook and the Book',
         'Story1': 'A cook sits in a nook.',
@@ -1078,7 +1078,7 @@ const advancedPhonicsBooks = {
     },
     // Learning Folk decodable review books (checked against the Sound Studio sequence)
     'lf_lake_day': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: a_e, ai, ay",
         'Cover': "A Day at the Lake",
         'Story1': "Jake and Kay go to the lake.",
@@ -1090,7 +1090,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_bright_kite': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: i_e, igh, y",
         'Cover': "Mike's Bright Kite",
         'Story1': "Mike has a bright kite.",
@@ -1102,7 +1102,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_rose_goat': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: o_e, oa, ow",
         'Cover': "Rose and the Goat",
         'Story1': "Rose has a goat. Its name is Bo.",
@@ -1114,7 +1114,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_green_sheep': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: ee, ea, he, she, we",
         'Cover': "Three Green Sheep",
         'Story1': "We see three green sheep.",
@@ -1126,7 +1126,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_dark_farm': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: ar, or",
         'Cover': "Dark on the Farm",
         'Story1': "It is dark on the farm.",
@@ -1138,7 +1138,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_girl_bird': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: er, ir, ur",
         'Cover': "The Girl and the Bird",
         'Story1': "A girl sat on the curb.",
@@ -1150,7 +1150,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_moon_room': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: oo (moon, book)",
         'Cover': "The Moon and the Book",
         'Story1': "Look at the moon!",
@@ -1162,7 +1162,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_loud_cow': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: ou, ow",
         'Cover': "The Loud Brown Cow",
         'Story1': "A brown cow is in town.",
@@ -1174,7 +1174,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_roy_coin': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: oi, oy",
         'Cover': "The Boy and the Coin",
         'Story1': "Roy is a boy with a toy.",
@@ -1186,7 +1186,7 @@ const advancedPhonicsBooks = {
         'TheEnd': "The End"
     },
     'lf_hawk_lawn': {
-        'Tier': "Tier 4: VCe & Vowel Teams",
+        'Tier': "Stage 4: VCe & Vowel Teams",
         'Focus': "Review: aw, au",
         'Cover': "The Hawk on the Lawn",
         'Story1': "At dawn, Paul saw a hawk.",
@@ -1205,7 +1205,7 @@ const advancedPhonicsBooks = {
 const findItDrawItBooks = {
     'outside_nature': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Nature Vocabulary (Pairs with Tier 1 & 2)',
+        'Focus': 'Nature Vocabulary (Pairs with Stage 1 & 2)',
         'Cover': 'Find It, Draw It: Nature Trail',
         'Story1': 'Find a green leaf and draw its shape.',
         'Story2': 'Find a tall tree and draw its trunk.',
@@ -1217,7 +1217,7 @@ const findItDrawItBooks = {
     },
     'sky_weather': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Weather Vocabulary (Pairs with Tier 2 & 4)',
+        'Focus': 'Weather Vocabulary (Pairs with Stage 2 & 4)',
         'Cover': 'Find It, Draw It: Sky & Weather',
         'Story1': 'Look up! Find the bright sun and draw it.',
         'Story2': 'Find a fluffy cloud and draw its shape.',
@@ -1229,7 +1229,7 @@ const findItDrawItBooks = {
     },
     'neighborhood': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Community Vocabulary (Pairs with Tier 2 & 3)',
+        'Focus': 'Community Vocabulary (Pairs with Stage 2 & 3)',
         'Cover': 'Find It, Draw It: On Our Street',
         'Story1': 'Find a parked car and draw its wheels.',
         'Story2': 'Find a bicycle and draw the handlebars.',
@@ -1241,7 +1241,7 @@ const findItDrawItBooks = {
     },
     'water_world': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Water Vocabulary (Pairs with Tier 3 & 4)',
+        'Focus': 'Water Vocabulary (Pairs with Stage 3 & 4)',
         'Cover': 'Find It, Draw It: Water & Splash',
         'Story1': 'Find a water drop and draw its ripple.',
         'Story2': 'Find a muddy puddle and draw its splash.',
@@ -1253,7 +1253,7 @@ const findItDrawItBooks = {
     },
     'backyard_critters': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Animals Vocabulary (Pairs with Tier 2 & 3)',
+        'Focus': 'Animals Vocabulary (Pairs with Stage 2 & 3)',
         'Cover': 'Find It, Draw It: Backyard Critters',
         'Story1': 'Find a friendly cat and draw its whiskers.',
         'Story2': 'Find a playful dog and draw its floppy ears.',
@@ -1265,7 +1265,7 @@ const findItDrawItBooks = {
     },
     'my_closet': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Clothing Vocabulary (Pairs with Tier 2 & 3)',
+        'Focus': 'Clothing Vocabulary (Pairs with Stage 2 & 3)',
         'Cover': 'Find It, Draw It: Clothes & Shoes',
         'Story1': 'Find your favorite hat and draw its brim.',
         'Story2': 'Find a shoe and draw its shoelaces.',
@@ -1277,7 +1277,7 @@ const findItDrawItBooks = {
     },
     'sports_park': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Park Vocabulary (Pairs with Tier 3)',
+        'Focus': 'Park Vocabulary (Pairs with Stage 3)',
         'Cover': 'Find It, Draw It: At the Park',
         'Story1': 'Find a bouncy ball and draw its patterns.',
         'Story2': 'Find a baseball bat and draw its handle.',
@@ -1289,7 +1289,7 @@ const findItDrawItBooks = {
     },
     'fruit_stand': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Fruit Vocabulary (Pairs with Tier 4 Vowel Teams)',
+        'Focus': 'Fruit Vocabulary (Pairs with Stage 4 Vowel Teams)',
         'Cover': 'Find It, Draw It: Fruit Stand',
         'Story1': 'Find a round red apple and draw its stem.',
         'Story2': 'Find a yellow banana and draw its peel.',
@@ -1301,7 +1301,7 @@ const findItDrawItBooks = {
     },
     'color_hunt': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Colors (Pairs with Tier 1 & 2)',
+        'Focus': 'Colors (Pairs with Stage 1 & 2)',
         'Cover': 'Find It, Draw It: Color Hunt',
         'Story1': 'Find something RED in your room and draw it.',
         'Story2': 'Find something BLUE near you and draw it.',
@@ -1313,7 +1313,7 @@ const findItDrawItBooks = {
     },
     'counting_fun': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Numbers 1–6 (Pairs with Tier 1)',
+        'Focus': 'Numbers 1–6 (Pairs with Stage 1)',
         'Cover': 'Find It, Draw It: Count Around You',
         'Story1': 'Find 1 clock on the wall and draw it.',
         'Story2': 'Find 2 shoes by the door and draw them.',
@@ -1325,7 +1325,7 @@ const findItDrawItBooks = {
     },
     'alphabet_fun': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Letter Formation A–F (Pairs with Tier 1)',
+        'Focus': 'Letter Formation A–F (Pairs with Stage 1)',
         'Cover': 'Find It, Draw It: Alphabet Shapes',
         'Story1': 'Draw a capital letter A shaped like a tent.',
         'Story2': 'Draw a letter B with two round bumps.',
@@ -1337,7 +1337,7 @@ const findItDrawItBooks = {
     },
     'feelings_faces': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Social Emotional (Pairs with Tier 2 & 3)',
+        'Focus': 'Social Emotional (Pairs with Stage 2 & 3)',
         'Cover': 'Find It, Draw It: Feelings & Faces',
         'Story1': 'Draw a big HAPPY face with a wide smile.',
         'Story2': 'Draw a SAD face with a little tear.',
@@ -1349,7 +1349,7 @@ const findItDrawItBooks = {
     },
     'basic_shapes': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Geometry Shapes (Pairs with Tier 1 & 2)',
+        'Focus': 'Geometry Shapes (Pairs with Stage 1 & 2)',
         'Cover': 'Find It, Draw It: Finding Shapes',
         'Story1': 'Find a CIRCLE in your home and draw it.',
         'Story2': 'Find a SQUARE with 4 equal sides and draw it.',
@@ -1361,7 +1361,7 @@ const findItDrawItBooks = {
     },
     'opposites_size': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Adjectives / Opposites (Pairs with Tier 2 & 3)',
+        'Focus': 'Adjectives / Opposites (Pairs with Stage 2 & 3)',
         'Cover': 'Find It, Draw It: Big and Small',
         'Story1': 'Find something BIG and draw it filling the page.',
         'Story2': 'Find something TINY and draw it in the corner.',
@@ -1373,7 +1373,7 @@ const findItDrawItBooks = {
     },
     'sound_hunt': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Auditory & Senses (Pairs with Tier 3 & 4)',
+        'Focus': 'Auditory & Senses (Pairs with Stage 3 & 4)',
         'Cover': 'Find It, Draw It: Loud & Quiet Sounds',
         'Story1': 'Draw something that makes a LOUD noise.',
         'Story2': 'Draw something that makes a QUIET sound.',
@@ -1385,7 +1385,7 @@ const findItDrawItBooks = {
     },
     'direction_game': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Spatial Prepositions (Pairs with Tier 2 & 3)',
+        'Focus': 'Spatial Prepositions (Pairs with Stage 2 & 3)',
         'Cover': 'Find It, Draw It: Positions & Space',
         'Story1': 'Draw an arrow pointing UP to the sky.',
         'Story2': 'Draw an arrow pointing DOWN to the floor.',
@@ -1397,7 +1397,7 @@ const findItDrawItBooks = {
     },
     'action_moves': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Verbs / Actions (Pairs with Tier 2 & 4)',
+        'Focus': 'Verbs / Actions (Pairs with Stage 2 & 4)',
         'Cover': 'Find It, Draw It: Action Moves',
         'Story1': 'Draw yourself RUNNING in your sneakers.',
         'Story2': 'Draw yourself JUMPING high in the air.',
@@ -1409,7 +1409,7 @@ const findItDrawItBooks = {
     },
     'my_kitchen': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Home Objects (Pairs with Tier 2 & 3)',
+        'Focus': 'Home Objects (Pairs with Stage 2 & 3)',
         'Cover': 'Find It, Draw It: In the Kitchen',
         'Story1': 'Find a spoon and draw its smooth round bowl.',
         'Story2': 'Find a fork and draw its four pointy tines.',
@@ -1421,7 +1421,7 @@ const findItDrawItBooks = {
     },
     'vehicle_world': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Vehicles & Transport (Pairs with Tier 3 & 4)',
+        'Focus': 'Vehicles & Transport (Pairs with Stage 3 & 4)',
         'Cover': 'Find It, Draw It: Things That Go',
         'Story1': 'Draw a long train chugging down the rails.',
         'Story2': 'Draw an airplane flying high above clouds.',
@@ -1433,7 +1433,7 @@ const findItDrawItBooks = {
     },
     'farm_life': {
         'Tier': 'Supplement: Fine Motor & Vocabulary',
-        'Focus': 'Farm Life (Pairs with Tier 2 & 4 R-Controlled)',
+        'Focus': 'Farm Life (Pairs with Stage 2 & 4 R-Controlled)',
         'Cover': 'Find It, Draw It: Down on the Farm',
         'Story1': 'Draw a big red barn with a tall roof.',
         'Story2': 'Draw a green tractor with giant rear tires.',
@@ -1445,10 +1445,10 @@ const findItDrawItBooks = {
     }
 };
 
-// Tier 5: Syllables & Morphology (Learning Folk decodable books)
+// Stage 5: Syllables & Morphology (Learning Folk decodable books)
 const tier5Books = {
     'lf_foxes_boxes': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "-s, -es",
         'Cover': "Foxes and Boxes",
         'Story1': "Six foxes sat on six boxes.",
@@ -1460,7 +1460,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_fishing': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "-ing",
         'Cover': "Fishing and Singing",
         'Story1': "Dad and I are fishing.",
@@ -1472,7 +1472,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_jake_jumped': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "-ed (/t/, /d/, /ed/)",
         'Cover': "Jake Jumped",
         'Story1': "Jake jumped in the mud.",
@@ -1484,7 +1484,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_popcorn': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "Compound words",
         'Cover': "Popcorn at Bedtime",
         'Story1': "It is bedtime.",
@@ -1496,7 +1496,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_kitten_basket': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "Closed syllables (rab|bit)",
         'Cover': "The Kitten in the Basket",
         'Story1': "A kitten is in a basket.",
@@ -1508,7 +1508,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_robot_pilot': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "Open syllables (ro|bot)",
         'Cover': "The Robot Pilot",
         'Story1': "Bo is a robot.",
@@ -1520,7 +1520,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_funny_puppy': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "-y ending",
         'Cover': "The Funny Puppy",
         'Story1': "Sam has a puppy.",
@@ -1532,7 +1532,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_little_turtle': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "-le ending",
         'Cover': "The Little Turtle",
         'Story1': "A little turtle sat on a table.",
@@ -1544,7 +1544,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_faster': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "-er, -est",
         'Cover': "Faster and Faster",
         'Story1': "Max runs fast.",
@@ -1556,7 +1556,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'lf_unpack': {
-        'Tier': "Tier 5: Syllables & Morphology",
+        'Tier': "Stage 5: Syllables & Morphology",
         'Focus': "un-, re-",
         'Cover': "Unpack and Repaint",
         'Story1': "We unpack the van.",
@@ -1568,7 +1568,7 @@ const tier5Books = {
         'TheEnd': "The End"
     },
     'helpful_rabbit': {
-        'Tier': 'Tier 5: Syllables & Morphology',
+        'Tier': 'Stage 5: Syllables & Morphology',
         'Focus': 'Review: two syllables, -ed, -ing, -ful',
         'Cover': 'The Helpful Rabbit',
         'Story1': 'A rabbit lived in a garden.',
@@ -1581,7 +1581,7 @@ const tier5Books = {
     }
 };
 
-// Global unified registry of all books across all 5 Tiers
+// Global unified registry of all books across all 5 Stages
 const allBooksRegistry = {
     ...(typeof foundationsBooks !== 'undefined' ? foundationsBooks : {}),
     ...(typeof learnToReadBooks !== 'undefined' ? learnToReadBooks : {}),

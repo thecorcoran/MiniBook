@@ -38,14 +38,14 @@
 
         <!-- Scope & Sequence Content Container -->
         <div class="scope-container">
-            <!-- Tier Filter Pills -->
+            <!-- Stage Filter Pills -->
             <div class="scope-filter-bar">
-                <button class="scope-filter-btn active" data-target="all">All Tiers</button>
-                <button class="scope-filter-btn" data-target="tier1">Tier 1: Foundations</button>
-                <button class="scope-filter-btn" data-target="tier2">Tier 2: CVC Words</button>
-                <button class="scope-filter-btn" data-target="tier3">Tier 3: Blends &amp; Digraphs</button>
-                <button class="scope-filter-btn" data-target="tier4">Tier 4: VCe &amp; Vowel Teams</button>
-                <button class="scope-filter-btn" data-target="tier5">Tier 5: Syllables &amp; Morphology</button>
+                <button class="scope-filter-btn active" data-target="all">All Stages</button>
+                <button class="scope-filter-btn" data-target="tier1">Stage 1: Foundations</button>
+                <button class="scope-filter-btn" data-target="tier2">Stage 2: CVC Words</button>
+                <button class="scope-filter-btn" data-target="tier3">Stage 3: Blends &amp; Digraphs</button>
+                <button class="scope-filter-btn" data-target="tier4">Stage 4: VCe &amp; Vowel Teams</button>
+                <button class="scope-filter-btn" data-target="tier5">Stage 5: Syllables &amp; Morphology</button>
                 <button class="scope-filter-btn" data-target="supplement">Supplement: Find It Draw It</button>
             </div>
 
@@ -54,7 +54,7 @@
                 <table class="scope-table">
                     <thead>
                         <tr>
-                            <th style="width: 14%;">Tier &amp; Stage</th>
+                            <th style="width: 14%;">Stage</th>
                             <th style="width: 22%;">Target Phonics Skill</th>
                             <th style="width: 24%;">Orton-Gillingham Focus &amp; Patterns</th>
                             <th style="width: 22%;">Aligned Mini-Books</th>
@@ -62,10 +62,10 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- Tier 1 -->
+                        <!-- Stage 1 -->
                         <tr class="tier-row" data-tier="tier1">
                             <td>
-                                <span class="tier-tag tier-1-tag">Tier 1</span>
+                                <span class="tier-tag tier-1-tag">Stage 1</span>
                                 <strong>Foundations</strong>
                                 <small>Pre-K / Early K</small>
                             </td>
@@ -92,10 +92,10 @@
                             </td>
                         </tr>
 
-                        <!-- Tier 2 -->
+                        <!-- Stage 2 -->
                         <tr class="tier-row" data-tier="tier2">
                             <td>
-                                <span class="tier-tag tier-2-tag">Tier 2</span>
+                                <span class="tier-tag tier-2-tag">Stage 2</span>
                                 <strong>CVC &amp; Closed Syllables</strong>
                                 <small>Kindergarten / Grade 1</small>
                             </td>
@@ -129,10 +129,10 @@
                             </td>
                         </tr>
 
-                        <!-- Tier 3 -->
+                        <!-- Stage 3 -->
                         <tr class="tier-row" data-tier="tier3">
                             <td>
-                                <span class="tier-tag tier-3-tag">Tier 3</span>
+                                <span class="tier-tag tier-3-tag">Stage 3</span>
                                 <strong>Blends &amp; Digraphs</strong>
                                 <small>Grade 1 / Intervention</small>
                             </td>
@@ -155,7 +155,7 @@
                                     <li><a href="templates.html?category=blends">Jack and the Duck (-ck)</a></li>
                                     <li><a href="templates.html?category=blends">The Glad Clam (l-blends)</a></li>
                                     <li><a href="templates.html?category=blends">The Best Nest (end blends)</a></li>
-                                    <li><a href="templates.html?category=blends">+8 More Tier 3 Books</a></li>
+                                    <li><a href="templates.html?category=blends">+8 More Stage 3 Books</a></li>
                                     <li><a href="templates.html?category=together">Read Together: 24 Tongue Twisters</a></li>
                                 </ul>
                             </td>
@@ -166,10 +166,10 @@
                             </td>
                         </tr>
 
-                        <!-- Tier 4 -->
+                        <!-- Stage 4 -->
                         <tr class="tier-row" data-tier="tier4">
                             <td>
-                                <span class="tier-tag tier-4-tag">Tier 4</span>
+                                <span class="tier-tag tier-4-tag">Stage 4</span>
                                 <strong>Advanced Phonics</strong>
                                 <small>Grades 1–2 / OG Tutoring</small>
                             </td>
@@ -202,10 +202,10 @@
                             </td>
                         </tr>
 
-                        <!-- Tier 5 -->
+                        <!-- Stage 5 -->
                         <tr class="tier-row" data-tier="tier5">
                             <td>
-                                <span class="tier-tag tier-5-tag">Tier 5</span>
+                                <span class="tier-tag tier-5-tag">Stage 5</span>
                                 <strong>Syllables &amp; Morphology</strong>
                                 <small>Grades 2–3 / Mastery</small>
                             </td>
@@ -257,7 +257,7 @@
                                 </ul>
                             </td>
                             <td>
-                                <em>Acts as the interactive supplement for all Tiers 1–5</em>
+                                <em>Acts as the interactive supplement for all Stages 1–5</em>
                             </td>
                         </tr>
                     </tbody>
@@ -274,7 +274,7 @@
 
     <script src="script.js"></script>
     <script>
-        // Interactive Tier Filter on Scope & Sequence Page
+        // Interactive Stage Filter on Scope & Sequence Page
         document.addEventListener('DOMContentLoaded', () => {
             const filterButtons = document.querySelectorAll('.scope-filter-btn');
             const tableRows = document.querySelectorAll('.tier-row');

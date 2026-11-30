@@ -252,17 +252,17 @@ document.addEventListener('DOMContentLoaded', () => {
         const badge = document.createElement('div');
         badge.className = 'card-badge';
         if (bookType === 'foundations') {
-            badge.textContent = 'Tier 1: Letter Sounds';
+            badge.textContent = 'Stage 1: Letter Sounds';
         } else if (bookType === 'rhyming') {
-            badge.textContent = 'Tier 2: CVC Words';
+            badge.textContent = 'Stage 2: CVC Words';
         } else if (bookType === 'blends') {
-            badge.textContent = 'Tier 3: Blends & Digraphs';
+            badge.textContent = 'Stage 3: Blends & Digraphs';
         } else if (bookType === 'advanced') {
-            badge.textContent = 'Tier 4: VCe & Teams';
+            badge.textContent = 'Stage 4: VCe & Teams';
         } else if (bookType === 'together') {
             badge.textContent = 'Read Together';
         } else if (bookType === 'tier5') {
-            badge.textContent = 'Tier 5: Syllables';
+            badge.textContent = 'Stage 5: Syllables';
         } else {
             badge.textContent = 'Fine Motor Supplement';
         }
