@@ -11,7 +11,7 @@ The source lives in the [learningfolk](https://github.com/thecorcoran/learningfo
 |---|---|
 | `index.html` | `/little-books/` |
 | `templates.html?category=foundations` … `tier5` | `/little-books/?stage=1` … `5` |
-| `templates.html?category=together` / `find-it` | `/little-books/?shelf=together` / `draw` |
+| `templates.html?category=together` / `find-it` | `/little-books/` (these two collections were retired) |
 | `editor.html?book=…` | `/little-books/editor.html?book=…` |
 | `tracker.html` | `/little-books/tracker.html` |
 | `scope-sequence.html` | `/reading/#path` (the Reading Folk path) |
